@@ -33,7 +33,7 @@ function Home() {
       </div>
 
       <div style={{ marginTop: '4rem', textAlign: 'center' }}>
-        <h2 style={{ color: '#667eea', marginBottom: '1rem' }}>Why Travel?</h2>
+        <h2 style={{ color: '#0891b2', marginBottom: '1rem' }}>Why Travel?</h2>
         <p style={{ fontSize: '1.1rem', color: '#555', maxWidth: '800px', margin: '0 auto', lineHeight: '1.8' }}>
           Travel opens your mind to new cultures, experiences, and perspectives. 
           Each destination tells a unique story through its architecture, people, and traditions. 

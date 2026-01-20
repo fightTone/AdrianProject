@@ -52,8 +52,8 @@ function Statistics() {
                 </tbody>
               </table>
 
-              <div style={{ marginTop: '1rem', padding: '1rem', background: '#f5f5f5', borderRadius: '5px' }}>
-                <p style={{ color: '#667eea', fontWeight: 'bold' }}>
+              <div style={{ marginTop: '1rem', padding: '1rem', background: '#f0f9ff', borderRadius: '5px', border: '2px solid #0891b2' }}>
+                <p style={{ color: '#0891b2', fontWeight: 'bold' }}>
                   Peak Year: {spot.visitStats.reduce((max, stat) => 
                     stat.visitors > max.visitors ? stat : max
                   ).year} with {formatNumber(maxVisitors)} visitors
